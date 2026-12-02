@@ -129,6 +129,6 @@ More detail is on [Getting Started](Getting-Started).
 
 <div align="center">
 
-Made by [Likhith Raju P](https://github.com/likhithrajudev) · Released under the [MIT License](https://github.com/likhithrajudev/octowatch/blob/main/LICENSE)
+Made with ❤️ by [Likhith Raju P](https://github.com/likhithrajudev) · Released under the [MIT License](https://github.com/likhithrajudev/octowatch/blob/main/LICENSE)
 
 </div>
